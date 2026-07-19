@@ -1,0 +1,32 @@
+
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: '산책 연습',
+      home: Scaffold(
+        appBar: AppBar(
+          title: const Text('나도 개랑 산책하고 싶어 🐕'),
+        ),
+        body: const Center(
+          child: Text(
+            '재미있는 건강습관 만들기 메롱!',
+            style: TextStyle(
+              fontSize: 30,
+              color: Colors.blue,
+            ),
+            textAlign: TextAlign.center,
+          ),
+        ),
+      ),
+    );
+  }
+}
