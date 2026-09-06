@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
         ),
         body: const Center(
           child: Text(
-            '재미있는 건강습관 만들기 영롱 메롱! 사랑해!',
+            '재미있는 건강습관 만들기 영롱 메롱! 사랑해!반사~~~~~~ ㅎ.ㅎ',
             style: TextStyle(
               fontSize: 50,
               color: Colors.blue,
